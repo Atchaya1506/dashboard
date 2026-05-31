@@ -6,7 +6,7 @@ A comprehensive data analysis dashboard built with **Python** and **Streamlit** 
 
 ## 🚀 Live Demo
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app-name.streamlit.app)
+https://dashboard-4yv6zmjugkjzowhx8kgyya.streamlit.app/Overview
 
 ---
 
@@ -167,9 +167,9 @@ http://localhost:8501
 
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+  ATCHAYA B
+- GitHub: https://github.com/Atchaya1506
+- LinkedIn: www.linkedin.com/in/atchaya-b-08729032a
 
 ---
 
