@@ -1,16 +1,16 @@
-# 🎓 Online Education Platform Analysis Dashboard
+#  Online Education Platform Analysis Dashboard
 
 A comprehensive data analysis dashboard built with **Python** and **Streamlit** to analyze online courses from **Coursera**, **Udemy**, and **edX**.
 
 ---
 
-## 🚀 Live Demo
+##  Live Demo
 
 https://dashboard-4yv6zmjugkjzowhx8kgyya.streamlit.app/Overview
 
 ---
 
-## 📊 Project Overview
+##  Project Overview
 
 This project analyzes **5,417 online courses** across 3 major platforms to uncover insights about:
 
@@ -22,7 +22,7 @@ This project analyzes **5,417 online courses** across 3 major platforms to uncov
 
 ---
 
-## 🖥️ Dashboard Pages
+##  Dashboard Pages
 
 | Page | Content |
 |------|---------|
@@ -34,7 +34,7 @@ This project analyzes **5,417 online courses** across 3 major platforms to uncov
 
 ---
 
-## 🔍 Key Insights
+##  Key Insights
 
 - **Coursera** has the most students — **80.6 Million** 🏆
 - **Machine Learning** (Coursera) is the #1 most enrolled course — **3.2M students**
@@ -45,7 +45,7 @@ This project analyzes **5,417 online courses** across 3 major platforms to uncov
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 education-dashboard/
@@ -64,7 +64,7 @@ education-dashboard/
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 | Tool | Purpose |
 |------|---------|
@@ -76,7 +76,7 @@ education-dashboard/
 
 ---
 
-## 📦 Installation & Setup
+## Installation & Setup
 
 ### 1. Clone the repository
 ```bash
@@ -101,7 +101,7 @@ http://localhost:8501
 
 ---
 
-## 📊 Dataset Information
+## Dataset Information
 
 | Platform | Courses | Source |
 |----------|---------|--------|
@@ -140,7 +140,7 @@ http://localhost:8501
 
 ---
 
-## 🎯 Analysis Performed
+## Analysis Performed
 
 1. **Course Popularity Analysis** — Most enrolled courses across platforms
 2. **Platform Comparison** — Students, courses, engagement per platform
@@ -153,7 +153,7 @@ http://localhost:8501
 
 ---
 
-## 🌟 Features
+## Features
 
 - ✅ **Interactive Charts** — Hover, zoom, click to filter
 - ✅ **Sidebar Filters** — Filter by platform, difficulty, subject
@@ -165,17 +165,11 @@ http://localhost:8501
 
 ---
 
-## 👨‍💻 Author
+## Author
 
   ATCHAYA B
 - GitHub: https://github.com/Atchaya1506
 - LinkedIn: www.linkedin.com/in/atchaya-b-08729032a
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
